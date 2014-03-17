@@ -1,1 +1,1 @@
-Welcome to the crsx wiki!
+Once a month the team meets to talk about various issues related to CRSX. More details [here](Meetup).
