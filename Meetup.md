@@ -1,12 +1,14 @@
 Once the month, the team meets to discuss various topics related to CRSX. Everyone is welcome to join!
 
+We call this **CHUM**: CRSX and HACS User Meetup.
+
 The next meetup will be held at the [IBM Watson Research Center in Yorktown Heights, NY](http://www.research.ibm.com/labs/watson/visitor.shtml) on April 2nd 2014. Register by sending an [email](mailto:villard@us.ibm.com) indicating your name.
 
 The agenda is:
 
 * 10am-11:30am: Talk from Kristoffer H. Rose:
 
-**Shifting Attribute Grammars to Higher Order Rewriting**
+  **Shifting Attribute Grammars to Higher Order Rewriting**
 
   Kristoffer H. Rose, Two Sigma Labs
 
@@ -18,3 +20,4 @@ The agenda is:
  * How to make HACS less syntax heavy?
  * Antlr v4 and HACS: how are they related?
  * Near-term HACS work direction
+ * Future of CRSX/HACS plugin?
