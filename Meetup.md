@@ -6,7 +6,7 @@ The next meetup will be held at the [IBM Watson Research Center in Yorktown Heig
 
 The agenda is:
 
-* 10am-11:30am: Talk from Kristoffer H. Rose:
+* 10am-11:30am: Talk from Kristoffer H. Rose. (Room: 30-019B)
 
   **Shifting Attribute Grammars to Higher Order Rewriting**
 
@@ -15,7 +15,7 @@ The agenda is:
   Abstract: We demonstrate core higher-order attribute contraction schemes (Core HACS), a formal system for higher-order rewriting extended with attributes as used in attribute grammars. We explain how the published HACS compiler generation language translates into Core HACS, and discuss the properties of the class of generated systems. 
 
 * 11:30am-1pm : Lunch with extended group of people. Location:  http://www.okinawayorktownheights.com
-* 1pm-3pm     : Open discussion.
+* 1pm-3pm     : Open discussion. (Room: 30-217D)
  Possible topics:
  * How to make HACS less syntax heavy?
  * Antlr v4 and HACS: how are they related?
