@@ -10,7 +10,7 @@ The agenda is:
 
   Kristoffer H. Rose, Two Sigma Labs
 
-**Abstract:** We demonstrate core higher-order attribute contraction schemes (Core HACS), a formal system for higher-order rewriting extended with attributes as used in attribute grammars. We explain how the published HACS compiler generation language translates into Core HACS, and discuss the properties of the class of generated systems. 
+  **Abstract:** We demonstrate core higher-order attribute contraction schemes (Core HACS), a formal system for higher-order rewriting extended with attributes as used in attribute grammars. We explain how the published HACS compiler generation language translates into Core HACS, and discuss the properties of the class of generated systems. 
 
 * 11:30am-1pm : Lunch with extended group of people. Location:  http://www.okinawayorktownheights.com
 * 1pm-3pm     : Open discussion. Possible topics: (Room: 30-217D)
