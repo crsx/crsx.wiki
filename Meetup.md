@@ -2,4 +2,4 @@ About once every one or two months, the team meets to discuss various topics rel
 
 We call this **CHUM**: CRSX and HACS User Meetup.
 
-* [CHUM 1] at the [IBM Watson Research Center in Yorktown Heights, NY](http://www.research.ibm.com/labs/watson/visitor.shtml) on April 2nd 2014.
+* [CHUM 1](CHUM 1) at the [IBM Watson Research Center in Yorktown Heights, NY](http://www.research.ibm.com/labs/watson/visitor.shtml) on April 2nd 2014.
