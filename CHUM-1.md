@@ -21,4 +21,11 @@ The agenda is:
 
 ### Summary
 
+The schedule was reversed: we started with discussions of HACS and CRSX. The following issues were discussed:
+* We need a smoke test for CRSX, which should include a test that HACS builds.
+* CRSX and HACS should be separate projects: this will be designed and executed starting in late April.
+* PG should be retired. This means that we need an easy way to build terms in stock parser generators in both C and Java, and HACS's CookPG stage needs to be updated to use it.
+* [crsx.org](http://crsx.org) is now under control of a CRSX participant.  We should consider renaming the CRSX packages to org.crsx.* (the HACS packages currently under rewriting will do this).
+
+
 Kris gave his presentation, which can be found [on SourceForge](http://crsx.cvs.sourceforge.net/viewvc/crsx/crsx-doc/Watson-chum1-2014/formal-explanation-present.pdf?revision=1.1).
