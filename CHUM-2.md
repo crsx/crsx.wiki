@@ -1,4 +1,4 @@
-The second CRSX & HACS User Meetup is tentatively scheduled for May 14 at [Two Sigma](http://twosigma.com) in New York. Registrater by e-mail to [Kris](Kris).
+The second CRSX & HACS User Meetup is tentatively scheduled for May 14 at [Two Sigma](http://twosigma.com) in New York. Register by e-mail to [Kris](Kris).
 
 ### Agenda
 
