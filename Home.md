@@ -2,4 +2,4 @@ The main CRSX (and HACS) development is on GitHub, and this wiki is meant to con
 
 * About once a month the team has a [Meetup](Meetup) to talk about various issues related to CRSX and HACS.
 
-The main entry point to CRSX information is the [crsx.org](http://crsx.org) home page.
+Links on [crsx.org](http://crsx.org) should point here.
