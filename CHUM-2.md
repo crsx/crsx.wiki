@@ -5,6 +5,7 @@ The second CRSX & HACS User Meetup is tentatively scheduled for May 14 at [Two S
 1. The new HACS architecture, designed for compilation ([Kris](Kris))
 1. Where are we with refactoring CRSX/PG or HACS/CookPG to generate C parsers?
 1. Where are we with a smoke test for CRSX?
+1. What features are in CRSX but not in HACS?
 
 ### Directions
 
