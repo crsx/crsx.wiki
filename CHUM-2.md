@@ -1,4 +1,4 @@
-The second CRSX & HACS User Meetup will be June 12, 2014, at [Two Sigma](http://twosigma.com) in New York, from 10am until 4pm.
+The second CRSX & HACS User Meetup will be **Thursday, June 12, 2014**, at [Two Sigma](http://twosigma.com) in New York, from 10am until 4pm.
 
 ### Time and Place
 
