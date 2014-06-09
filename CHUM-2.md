@@ -15,4 +15,4 @@ You must register by sending an e-mail to [Kris](Kris), who will then provide de
 1. Where are we with a smoke test for CRSX?
 1. What features are in CRSX but not in HACS?
 1. Hackathon hour to fix HACS & CRSX bugs?
-1. Discuss Issue #7.
+1. Discuss [Issue #7](https://github.com/crsx/crsx/issues/7).
