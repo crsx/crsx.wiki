@@ -27,4 +27,7 @@ You must register by sending an e-mail to [Kris](Kris), who will then provide de
 
 ### 3pm-4pm: Theory Presentation.
 
-* 3.00pm. Kristoffer Rose & Jerome Simeon: Io--A Calculus of Inputs and Outputs.
+Kristoffer Rose & Jerome Simeon: _Io--A Calculus of Inputs and Outputs._
+
+The "io" calculus is a novel very low level symbolic theoretic mechanism for describing data flows between inputs and outputs (also known as producers and consumers) in a way that we believe will permit precise reasoning about concurrency and complexity properties of data processing algorithms.
+
