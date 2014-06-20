@@ -1,7 +1,5 @@
 The second CRSX & HACS User Meetup will be **Wednesday, June 25, 2014**, at [Two Sigma](http://twosigma.com) in New York, from 10am until 4pm.
 
-## Time and Place
-
 Two Sigma is at [100 Avenue of the Americas](http://goo.gl/maps/0YKQ9), easily reached by New York City Subway line 1 to Canal Street.
 
 ## Registration
