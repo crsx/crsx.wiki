@@ -8,26 +8,28 @@ You must register by sending an e-mail to [Kris](Kris), who will then provide de
 
 ## Agenda
 
-### 10am-12pm: CRSX Evolution
+### 10am-11.30am: CRSX Evolution
+
+This session is dedicated to the development of the base CRSX language and tools.
 
 * 10.00am. Morris Matsa (IBM): On recent performance improvement and _brainstorm_ on future performance improvements in CRSX 3.1.
 * 10.30am. **Discussion:** Process for _decision procedure_ and _smoke testing_ of new language features, extensions, and consistency across supported platforms.
 * 11.00am. **Hackathon:** Clean up current github repository and establish development cycle.
-
-
-* Discuss Core CRSX
+* 11.30am. **Discussion:** Core CRSX.
 
 ### 12pm-1pm: Lunch
 
-### 1pm-3pm: HACS Evolution
+### 1pm-2pm: Theoretical Talks.
 
-* 1.00pm. Kristoffer Rose (Two Sigma): The new HACS architecture, designed for compilation.
-* 1.30pm. Lionel Villard (IBM): Transitional HACS discussion.
-* 2.00pm. **Discussion:** HACS Parser situation. Where are we with refactoring CRSX/PG or HACS/CookPG to generate C parsers? How about the lexer size ([Issue #7](https://github.com/crsx/crsx/issues/7)).
+Talks on theoretical subjects with strong relation to compiler generation and higher order rewriting.
 
-### 3pm-4pm: Theory Presentation.
+* 1.00pm: Antonis Stampoulis (MIT CSAIL), joint with Adam Chlipala (MIT CSAIL): _The Makam metalanguage: Reducing the cost of experimentation in programming languages research._ We present Makam, a metalanguage that aims to help programming language researchers prototype their ideas quickly. Makam is a logic programming language based on λProlog that allows users to write declarative executable specifications of type systems, translations between languages and other compilation phases. We have so far been successful in using Makam to model a number of substantial examples, like the type systems of OCaml, VeriML and Ur/Web, and the classic System F to Typed Assembly Language compilation procedure. Each one of these developments takes between 500 and 1000 lines of highly readable code. The core of Makam is small and conceptually clear, complimenting higher-order abstract syntax and higher-order unification with polymorphic typing, true higher-order predicates and staging. Taken together, this leads to a surprisingly expressive formalism, that
+allows a number of design patterns to effectively deal with common language implementation challenges.
 
-Kristoffer Rose & Jerome Simeon: _Io--A Calculus of Inputs and Outputs._
+* 1.30pm. Kristoffer Rose (Two Sigma) & Jerome Simeon (IBM Research): _Io--A Calculus of Inputs and Outputs._ The "io" calculus is a novel very low level symbolic theoretic mechanism for describing data flows between inputs and outputs (also known as producers and consumers) in a way that we believe will permit precise reasoning about concurrency and complexity properties of data processing algorithms.
 
-The "io" calculus is a novel very low level symbolic theoretic mechanism for describing data flows between inputs and outputs (also known as producers and consumers) in a way that we believe will permit precise reasoning about concurrency and complexity properties of data processing algorithms.
+### 2pm-4pm: HACS Evolution
 
+* 2.00pm. Kristoffer Rose (Two Sigma): The new HACS architecture, designed for compilation.
+* 2.30pm. Lionel Villard (IBM): Transitional HACS discussion.
+* 3.00pm. **Discussion:** HACS Parser situation. Where are we with refactoring CRSX/PG or HACS/CookPG to generate C parsers? How about the lexer size ([Issue #7](https://github.com/crsx/crsx/issues/7)).
