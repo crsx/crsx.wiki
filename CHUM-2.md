@@ -8,7 +8,7 @@ You must register by sending an e-mail to [Kris](Kris), who will then provide de
 
 ## Agenda
 
-### 10am-11.30am: CRSX Evolution
+### 10am-12pm: CRSX Evolution
 
 This session is dedicated to the development of the base CRSX language and tools.
 
