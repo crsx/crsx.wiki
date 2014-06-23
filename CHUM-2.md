@@ -33,5 +33,5 @@ allows a number of design patterns to effectively deal with common language impl
 Session dedicated to the evolution and adoption of the HACS compiler generation frontend.
 
 * 2.00pm. Kristoffer Rose (Two Sigma): The new HACS architecture, designed for compilation.
-* 2.30pm. Lionel Villard (IBM): Transitional HACS discussion.
+* 2.30pm. Lionel Villard (IBM): Transitional HACS talk and discussion.
 * 3.00pm. **Discussion:** HACS Parser situation. Where are we with refactoring CRSX/PG or HACS/CookPG to generate C parsers? How about the lexer size ([Issue #7](https://github.com/crsx/crsx/issues/7)).
