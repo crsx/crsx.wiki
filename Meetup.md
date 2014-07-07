@@ -1,4 +1,4 @@
-About once every one or two months, the team meets to discuss various topics related to CRSX and HACS. Everyone is welcome to join!
+About every couple of months the team meets to discuss various topics related to CRSX and HACS. Everyone is welcome to join!
 
 We call this **CHUM**: CRSX and HACS User Meetup.
 
