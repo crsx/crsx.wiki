@@ -2,7 +2,7 @@ This wiki page tracks the list of enhancements likely to be in CRSX 4.
 
 ## Performance 
 
-- Thunk elimination
+- [Strict Rewriting](https://github.com/crsx/crsx/wiki/Strict-Rewriting)
 - Memoization
 - Strictness analysis
 - Closure conversion
