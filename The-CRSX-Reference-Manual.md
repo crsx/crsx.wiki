@@ -13,14 +13,7 @@ This section describes how pattern matching works, in particular for meta expres
 For instance, the pattern:
      P[x y.#[x, y]]
 
-matches a term P with one argument, an abstraction with two binders. 
-
-    Design issue: is the order of the meta-arguments relevant? 
-    For instance, is this pattern P[x y.#[y, x]] exactly the same? 
-    The CRSX interpreter suggests they are not.
-
-
-
+matches a term P with one argument, an abstraction with two binders. It also says `#` depends on the 2 binders x and y. The order in which the binders are specified in the `#` is not relevant.
 
 
 ![](http://latex.codecogs.com/gif.latex?%5Clambda%20x.x%20%5Crightarrow%20x)
