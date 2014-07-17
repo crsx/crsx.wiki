@@ -15,7 +15,9 @@ For instance, the pattern:
 
 matches a term P with one argument, an abstraction with two binders. 
 
-    Design issue: is the order of the meta-arguments relevant? For instance, is this pattern P[x y.#[y, x]] exactly the same? The CRSX interpreter suggests they are not.
+    Design issue: is the order of the meta-arguments relevant? 
+    For instance, is this pattern P[x y.#[y, x]] exactly the same? 
+    The CRSX interpreter suggests they are not.
 
 
 
