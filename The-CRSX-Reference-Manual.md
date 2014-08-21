@@ -38,6 +38,25 @@ On Ubuntu, XComposer is used. (a composer file should be provided)
 
 ## Constructor
 
+A `constructor` is a sequence of characters following this grammar:
+
+    CONSTRUCTOR        : (CONSTRUCTOR_PREFIX | CONNECTOR PART) (CONNECTOR PART)*
+
+    CONSTRUCTOR_PREFIX : UPPER ALPHANUMERIC*
+                       | OTHER+
+                       | any unicode characters except lower case ones 
+    CONNECTOR          : "-" | "_" 
+    PART               : (CONSTRUCTOR_PREFIX 
+                       | VARIABLE_PREFIX 
+                       | METAVARIABLE_PREFIX 
+                       | NUMERIC 
+                       | ATOM | STRING )? >
+    ALPHANUMERIC       : UPPER | LOWER | DIGIT
+    UPPER              : ["A"-"Z","_","$","\u00C0"-"\u00D6","\u00D8"-"\u00DE"]
+    LOWER              : ["a"-"z","\u00DF"-"\u00F6","\u00F8"-"\u00FF"]
+    DIGIT              : ["0"-"9"]
+    OTHER              : ["@","^","*","+","-","`","|", "/","!","?","%","=","~",":","\u2190"-"\u21ff"]
+
 ## Variable
 
 # Rules
