@@ -13,10 +13,8 @@ CRSX has been tested on OSX and Ubuntu.
 `git` must be installed on your system.
 
 ICU is required to compile CRSX. You can install it as follows:
-* on OSX: either use macport or homebrew. 
+* on OS X: either use macport or homebrew. 
 * on Ubuntu: type `apt-get install libicu52` (or older/newer version)   
-
-
 
 ## Installation
 
@@ -32,7 +30,7 @@ This is assuming all required libraries have been downloaded and installed in th
 
 CRSX input consists of a sequence of unicode characters. Some CRSX operators and markers are characters not commonly found on standard keyboards. 
 
-On OSX, one easy way to type CRSX characters is to define a custom keyboard layout. A US keyboard layout for CRSX is available in  `crsx/ide`. Copy `US-CRSX.keylayout` in `~/Library/Keyboard Layout` and reboot your computer. Activate the new keyboard layout in `System Preferences -> Keyboard -> Input Sources`
+On `OS X`, one easy way to type CRSX characters is to define a custom keyboard layout. A US keyboard layout for CRSX is available in  `crsx/ide`. Copy `US-CRSX.keylayout` in `~/Library/Keyboard Layout` and reboot your computer. Activate the new keyboard layout in `System Preferences -> Keyboard -> Input Sources`
 
 On Ubuntu, XComposer is used. (a composer file should be provided)
 
