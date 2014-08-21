@@ -57,6 +57,14 @@ A `constructor` is a sequence of characters following this grammar:
     DIGIT              : ["0"-"9"]
     OTHER              : ["@","^","*","+","-","`","|", "/","!","?","%","=","~",":","\u2190"-"\u21ff"]
 
+Here some examples of constructor:
+
+    Cons
+    $Cons
+    _Cons
+    
+
+
 ## Variable
 
 # Rules
