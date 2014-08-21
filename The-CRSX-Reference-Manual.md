@@ -19,10 +19,24 @@ ICU is required to compile CRSX. You can install it as follows:
 CRSX is hosted on github.com. To download and compile the code, type the following commands in a terminal:
 
     git clone https://github.com/crsx/crsx.git
-    cd crsx
+    cd crux
     make 
 
 This is assuming `git` is installed on your system and all required libraries have been downloaded and installed in the `crsx/lib` directory.
+
+## Typing Unicode Characters
+
+CRSX input consists of a sequence of unicode characters. Some CRSX operators and markers are characters not commonly found on standard keyboards. 
+
+On OSX, one easy way to type CRSX characters is to define a custom keyboard layout. A US keyboard layout for CRSX is available in  `crsx/ide`. Copy `US-CRSX.keylayout` in `~/Library/Keyboard Layout` and reboot your computer. Activate the new keyboard layout in `System Preferences -> Keyboard -> Input Sources`
+
+On Ubuntu, XComposer is used. (a composer file should be provided)
+
+# Lexical Structure
+
+## Constructor
+
+## Variable
 
 # Rules
 
