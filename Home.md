@@ -1,4 +1,4 @@
-**CRSX** and **HACS** are two programming languages specifically designed for developing any kinds of compilers. They both feature a powerful way to specify and directly manipulate user syntax, as opposed as cumbersomly working off an AST API.
+**CRSX** and **HACS** are two programming languages specifically designed for developing any kinds of compilers. They both feature a powerful way to specify and directly manipulate user syntax, as opposed as cumbersomely working off an AST API.
 
 # Introduction
 
