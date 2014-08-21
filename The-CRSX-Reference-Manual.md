@@ -10,9 +10,13 @@ Disclaimer: there is not much yet and written as needed (as opposed as in logica
 
 CRSX has been tested on OSX and Ubuntu. 
 
+`git` must be installed on your system.
+
 ICU is required to compile CRSX. You can install it as follows:
 * on OSX: either use macport or homebrew. 
 * on Ubuntu: type `apt-get install libicu52` (or older/newer version)   
+
+
 
 ## Installation
 
@@ -22,7 +26,7 @@ CRSX is hosted on github.com. To download and compile the code, type the followi
     cd crsx
     make 
 
-This is assuming `git` is installed on your system and all required libraries have been downloaded and installed in the `crsx/lib` directory.
+This is assuming all required libraries have been downloaded and installed in the `crsx/lib` directory.
 
 ## Typing Unicode Characters
 
