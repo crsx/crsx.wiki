@@ -1,8 +1,28 @@
 # Introduction
 
-This document is the reference manual for CRSX v4.
+This document is the reference manual for CRSX v3.X. It provides information about the CRSX syntax and semantic, as well as its correspondence to core CRSX. 
 
-Disclaimer: there is not much yet and written as needed (as opposed in logical order)
+Disclaimer: there is not much yet and written as needed (as opposed as in logical order)
+
+# Getting Started
+
+## System requirements
+
+CRSX has been tested on OSX and Ubuntu. 
+
+ICU is required to compile CRSX. You can install it as follows:
+* on OSX: either use macport or homebrew. 
+* on Ubuntu: type `apt-get install libicu52` (or older/newer version)   
+
+## Installation
+
+CRSX is hosted on github.com. To download and compile the code, type the following commands in a terminal:
+
+    git clone https://github.com/crsx/crsx.git
+    cd crsx
+    make 
+
+This is assuming `git` is installed on your system and all required libraries have been downloaded and installed in the `crsx/lib` directory.
 
 # Rules
 
