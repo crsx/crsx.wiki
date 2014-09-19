@@ -36,6 +36,10 @@ From the CRSX root directory, type the following commands in a terminal:
 
 You should see `'@'["3.6288E+06"]`
 
+Each rewriting step can be observed by turning on tracing, as follows:
+
+    ./a.out term=8 wrapper=Start crsx-debug-steps
+
 ## Typing Unicode Characters
 
 CRSX input consists of a sequence of unicode characters. Some CRSX operators and markers are characters not commonly found on standard keyboards. 
