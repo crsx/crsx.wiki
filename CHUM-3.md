@@ -1,0 +1,1 @@
+CHUM 3 is tentatively scheduled for October 29th, somewhere in New England. 
