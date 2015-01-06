@@ -30,15 +30,15 @@ This is assuming all required libraries have been downloaded and installed in th
 
 From the CRSX root directory, type the following commands in a terminal:
 
-    cd samples/fact
+    cd samples/factorial
     ../../bin/crsx compile fact.crs
-    ./a.out term=8 wrapper=Start
+    ./fact term=8 wrapper=Fact
 
-You should see `'@'["3.6288E+06"]`
+You should see `"40320"`
 
 Each rewriting step can be observed by turning on tracing, as follows:
 
-    ./a.out term=8 wrapper=Start crsx-debug-steps
+    ./fact term=8 wrapper=Fact crsx-debug-steps
 
 ## Typing Unicode Characters
 
