@@ -28,8 +28,9 @@ CRSX is hosted on github.com. To download and enter the directory, type the foll
 ## Installation
 
 The code needs to be compile using this command :
+ [Note: The -j1 to turn off parallel make is because of a temporary bug in the makefile that would build in the wrong order and error.  It tends to only matter the first time you make, subsequent incremental makes should be fine parallel.]
 
-    make
+    make -j1
 
 This might take a few minutes.
 
