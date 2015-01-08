@@ -31,6 +31,15 @@ The code needs to be compile using this command :
 
 This might take a few minutes.
 
+If you get this compilation error:
+    gcc -g -Wall -I. -DCRSX_ENABLE_PROFILING -DDEBUG -g -c crsx.c -o build/crsx.o
+    crsx.c:11:30: fatal error: unicode/umachine.h: No such file or directory
+    #include <unicode/umachine.h>
+                              ^
+    compilation terminated.
+
+it means ICU hasn't been installed on your system. See above for instructions.
+
 ## Running a sample
 
 From the CRSX root directory, type the following commands in a terminal:
