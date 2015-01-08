@@ -14,7 +14,9 @@ CRSX has been tested on OSX and Ubuntu.
 
 ICU is required to compile CRSX. You can install it as follows:
 * on OS X: either use macport or homebrew. 
-* on Ubuntu: type `apt-get install libicu52` (or older/newer version)   
+* on Ubuntu: 
+     * type `sudo apt-get install libicu52` (or older/newer version)   
+     * type `sudo apt-get install libicu-dev`
 
 ## Download
 
