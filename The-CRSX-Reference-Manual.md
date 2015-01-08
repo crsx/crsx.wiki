@@ -25,33 +25,18 @@ CRSX is hosted on github.com. To download and enter the directory, type the foll
 
 ## Installation
 
-Before compiling the code, you need all required libraries to be downloaded and installed in the `crsx/lib` directory.  This includes javacc.jar and antlr-runtime-3.1.3.jar - and for now that's all.  An easy enough way to do this is lazily - skip this step and proceed to the next step of compiling with 'make'.  For any missing dependency, the make script with stop telling you that you forgot it and where to get it from.  Put it in place where the make message tells you to and then try again.
-
-Here's what happened to me in January 2015 - this exact list might get out of date but obviously the messages from the makefile should be up-to-date so just try it yourself:
-
-    /crsx$ make
-    Makefile:19: *** No javacc.jar found.  Get http://java.net/projects/javacc/downloads/download/oldversions%252Fjavacc-4.2.zip (or any later version), extract javacc-4.2/bin/lib/javacc.jar, and store it in lib/ as javacc.jar..  Stop.
-
-I happened to have javacc.jar on my system, so I just copied mine over.  Then I tried again:
-
-    /crsx$ make
-    Makefile:22: *** No lib/antlr-runtime-3.1.3.jar found.  Get http://www.antlr.org/download/antlr-runtime-3.1.3.jar and store it in lib/ as antlr-runtime-3.1.3.jar..  Stop.
-
-As you can see, the messages are pretty self-explanatory.
-
-Once all dependencies are in place, you can compile the code:
+The code needs to be compile using this command :
 
     make
 
 This might take a few minutes.
-
 
 ## Running a sample
 
 From the CRSX root directory, type the following commands in a terminal:
 
     cd samples/factorial
-    ../../bin/crsx compile fact.crs
+    make
     ./fact term=8 wrapper=Fact
 
 You should see `"40320"`
