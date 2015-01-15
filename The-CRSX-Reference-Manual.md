@@ -4,47 +4,8 @@ This document is the reference manual for CRSX v3.X. It provides information abo
 
 Disclaimer: there is not much yet and written as needed (as opposed as in logical order)
 
-# Getting Started
 
-## System requirements
-
-CRSX has been tested on OSX and Ubuntu. 
-
-`git` must be installed on your system, as well as `make`.
-
-ICU is required to compile CRSX. You can install it as follows:
-* on OS X: either use macport or homebrew. 
-* on Ubuntu: 
-     * type `sudo apt-get install libicu52` (or older/newer version)   
-     * type `sudo apt-get install libicu-dev`
-
-## Download
-
-CRSX is hosted on github.com. To download and enter the directory, type the following commands in a terminal:
-
-    git clone https://github.com/crsx/crsx.git
-    cd crsx
-
-## Installation
-
-The code needs to be compile using this command :
- [Note: The -j1 to turn off parallel make is because of a temporary bug in the makefile that would build in the wrong order and error.  It tends to only matter the first time you make, subsequent incremental makes should be fine parallel.]
-
-    make -j1
-
-This might take a few minutes.
-
-If you get this compilation error:
-
-    gcc -g -Wall -I. -DCRSX_ENABLE_PROFILING -DDEBUG -g -c crsx.c -o build/crsx.o
-    crsx.c:11:30: fatal error: unicode/umachine.h: No such file or directory
-    #include <unicode/umachine.h>
-                              ^
-    compilation terminated.
-
-it means ICU hasn't been installed on your system. See above for instructions.
-
-## Running a sample
+## Running Factorial
 
 From the CRSX root directory, type the following commands in a terminal:
 
