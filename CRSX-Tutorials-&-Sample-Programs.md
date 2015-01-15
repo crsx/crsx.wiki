@@ -1,5 +1,11 @@
 # CRSX Tutorials and Sample Programs
 
+## Getting Started
+
+* [Getting Started](Getting Started)
+
+## Tutorials and Sample Programs
+
 * [CRSX Sample Program #1: Butterfly](https://github.com/crsx/crsx/wiki/CRSX-Sample-Program:-Butterfly)
     * Learn about sorts, terms, data and function terms
 * [CRSX Sample Program #2: Peano](https://github.com/crsx/crsx/wiki/CRSX-Sample-Program:-Peano)
