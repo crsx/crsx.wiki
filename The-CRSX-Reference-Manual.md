@@ -73,17 +73,44 @@ matches a term P with one argument, an abstraction with two binders. It also say
 
 # Simple Term Syntax
 
-    UPPER ::= [A-Z]
-    LOWER ::= [a-z]
-    ALNUM ::= [0-9a-zA-Z]
-    SPACE_T ::=  '\t' | '\n' | '\v' | '\f'
-    CONSTRUCTOR_T ::=  ((UPPER|[_$])(ALNUM|[_$-])*|['']([^''\\]|\\[0-3]?[0-7]?[0-7]|\\[^0-7\n])*[''])
-    LITERAL_T ::= ([""]([^""\\]|\\[0-3]?[0-7]?[0-7]|\\[^0-7\n])*[""]|[0-9+-][0-9]*([.][0-9]+)?([Ee][+-]?[0-9]+)?)
-    VARIABLE_T ::= (LOWER|"\302\271")((ALNUM|[_-])|"\302\271"|"\341\265\207"|"\313\242")*
-    VARIABLEQ_T ::=  ("\302\271")?[v]([""]([^""\\]|\\[0-7][0-7]?[0-7]?|\\[^0-7\n])*[""]|['']([^''\\]|\\[0-7][0-7]?[0-7]?|\\[^0-7\n])*("\341\265\207")?[''])
-    VARIABLE ::= VARIABLE_T | VARIABLEQ_T;
-    TERM ::= VARIABLE | LITERAL_T
+```ANTLR
+
+term      : variable
+          | variable variables '.' term 
+          | simple
+          ;
+
+variable  : VARIABLE 
+          | VARIABLEQ
+          ;
+
+variables : variable variables?;
+
+simple    : properties? CONSTRUCTOR arguments?
+          | LITERAL
+          ;
+
+properties : '{' property? '}';
+
+property   : (variable ':' term 
+           | LITERAL ':' term
+           | CONSTRUCTOR ':' term) (';' property)?
+           ;
+
+arguments  : '[' terms ']';
+
+terms      : term (',' terms)?;
+
+UPPER       : [A-Z];
+LOWER       : [a-z];
+ALNUM       : [0-9a-zA-Z];
+SPACE       :  '\t' | '\n' | '\v' | '\f'
+CONSTRUCTOR : ((UPPER|[_$])(ALNUM|[_$-])*|['']([^''\\]|\\[0-3]?[0-7]?[0-7]|\\[^0-7\n])*[''])
+LITERAL     : ([""]([^""\\]|\\[0-3]?[0-7]?[0-7]|\\[^0-7\n])*[""]|[0-9+-][0-9]*([.][0-9]+)?([Ee][+-]?[0-9]+)?)
+VARIABLE    : (LOWER|"\302\271")((ALNUM|[_-])|"\302\271"|"\341\265\207"|"\313\242")*
+VARIABLEQ   : ("\302\271")?[v]([""]([^""\\]|\\[0-7][0-7]?[0-7]?|\\[^0-7\n])*[""]|['']([^''\\]|\\[0-7][0-7]?[0-7]?|\\[^0-7\n])*("\341\265\207")?[''])    
+
+```
     
-    TDB...    
 
 ![](http://latex.codecogs.com/gif.latex?%5Clambda%20x.x%20%5Crightarrow%20x)
