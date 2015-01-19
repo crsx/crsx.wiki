@@ -1,4 +1,4 @@
-# CRSX Sample Program #1: Butterfly
+# CRSX Sample Program: Butterfly
 
 This is the first CRSX sample program tutorial.
 
