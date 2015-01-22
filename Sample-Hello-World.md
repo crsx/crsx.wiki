@@ -63,6 +63,10 @@ Here's the sort declaration:
 
 This means that there is a term named "Go" which is a functional term and is of the sort named "State".
 
+For now you can think of a "Sort" as a "Type" in other languages.  We touch on explaining sorts more in a later tutorial [here](https://github.com/crsx/crsx/wiki/Sample%20Butterfly#sorts).
+
+In particular Go is a function that takes no arguments and this is declaring the type of the function.
+
 ### Rewrite rule
 
 Here's the rewrite rule itself:
@@ -70,6 +74,22 @@ Here's the rewrite rule itself:
     Go  → Hello-World;
 
 This looks kind-of straightforward, "Go" arrow "Hello-World" --- so, the system will always rewrite the term "Go" into the term "Hello-World".
+
+### Unicode Characters
+
+One thing you can already see is that CRSX requires use of non-ASCII unicode codepoints.  The most prevalent is the arrow character which you see here, and there are others.  Use of these characters is somewhat controversial because they are harder to type.  The advantage is that they don't interfere with other characters.  They are also easier to see sometimes - such as an arrow which is clearer than a dash followed by a greater-than.  But the key advantage is not overlapping with programming-language characters from the source and target languages and it is a questionable choice - and for now you just have to know that CRSX made this choice.
+
+### Pattern
+
+The left-side of a rewrite rule is called a "Pattern" - simply enough it is a pattern that matches some possible term trees.  If it matches, then this rule can rewrite, sometimes informally called firing- as in "this rule can fire".  If it doesn't match, then this rule can not rewrite.  It can match early in the program execution, or later, once or arbitrarily many times.
+
+In this example the pattern is "Go" but in later tutorials we will also introduce meta-variables which are variables that can match any sub-part of the term tree in the pattern.
+
+### Contractum
+
+The right-side of the rule is called its contractum.  The terms matched by the pattern on the left are transformed into the contracted terms on the right.  If meta-variables were used on the left, then they "contain" their matched terms and can be used at the right.
+
+A rule may result in more and larger terms on the right than the left - but the idea is that in general over time we are "reducing" the program to a normal form - thus the terminology of contracting towards that reduced normal value.
 
 ### Run
 
