@@ -40,6 +40,8 @@ it means ICU hasn't been installed on your system. See above for instructions.
 
 ## Running a sample
 
+Advanced: If you would like to understand this program as you compile and run it, see [CRSX Sample Program: Hello World](Sample Hello World).
+
 From the CRSX root directory, type the following commands in a terminal:
 
     cd samples/hello-world
