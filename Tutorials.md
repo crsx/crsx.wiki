@@ -3,7 +3,7 @@
 ## Tutorials and Sample Programs
 
 * [Getting Started](Getting Started)
-    * Learn how to download, compile, and be prepared to run CRSX
+    * Learn how to download, compile, and run CRSX
 * [CRSX Sample Program #1: Hello World](Sample Hello World)
     * Learn about pattern and contractum
 * [CRSX Sample Program #2: Butterfly](Sample Butterfly)
