@@ -5,6 +5,8 @@ For documentation editors
 
 Sphinx must be installed on your system. Just follow the [directions](http://sphinx-doc.org/latest/).
 
+Sphinx file format is ReStructuredText, which is explained on their website: http://sphinx-doc.org/latest/contents.html 
+
 The CRSX documentation is in [doc/sphinx](https://github.com/crsx/crsx/tree/master/doc/sphinx). 
 
 For publishing on github pages, the best is to checkout the gh-pages branch as a build subdirectory, like this:
