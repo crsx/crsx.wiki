@@ -2,7 +2,7 @@ About every couple of months the team meets to discuss various topics related to
 
 We call this **CHUM**: CRSX and HACS User Meetup.
 
-* [CHUM 3](CHUM 3) will likely be at an IBM facility in New England on October 29, 2014.
+* [CHUM 3](CHUM 3) will likely be at an IBM facility in New England sometimes in February 2015.
 
 * [CHUM 2](CHUM 2) at [Two Sigma in New York, NY](http://www.twosigma.com) on June 24, 2014.
 
