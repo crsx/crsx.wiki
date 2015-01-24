@@ -8,6 +8,7 @@ Sphinx must be installed on your system. Just follow the [directions](http://sph
 The CRSX documentation is in [doc/sphinx](https://github.com/crsx/crsx/tree/master/doc/sphinx). 
 
 For publishing on github pages, the best is to checkout the gh-pages branch as a build subdirectory, like this:
+
     doc/sphinx$ mkdir build
     doc/sphinx$ cd build
     doc/sphinx/build$ got clone https://github.com/crsx/crsx.git html
