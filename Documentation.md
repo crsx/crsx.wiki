@@ -13,7 +13,7 @@ For publishing on github pages, the best is to checkout the gh-pages branch as a
 
     doc/sphinx$ mkdir build
     doc/sphinx$ cd build
-    doc/sphinx/build$ got clone https://github.com/crsx/crsx.git html
+    doc/sphinx/build$ git clone https://github.com/crsx/crsx.git html
     doc/sphinx/build$ cd html
     doc/sphinx/build/html$ git checkout gh-pages
 
