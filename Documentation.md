@@ -9,7 +9,7 @@ Sphinx file format is ReStructuredText, which is explained on their website: htt
 
 The CRSX documentation source code has its own project [crsxdoc](https://github.com/crsx/crsxdoc). In order to make changes to it, you first need to make a crsxdoc clone on your local machine:
 
-    git clone https://github.com/crsx/crsxdoc.git
+    git clone https://github.com/crsx/crsxdoc.git crsxdoc
 
 For publishing on github pages, the best is to checkout the gh-pages branch as a build subdirectory, like this:
 
