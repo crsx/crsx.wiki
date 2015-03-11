@@ -7,22 +7,24 @@ Sphinx must be installed on your system. Just follow the [directions](http://sph
 
 Sphinx file format is ReStructuredText, which is explained on their website: http://sphinx-doc.org/latest/contents.html 
 
-The CRSX documentation is in [doc/sphinx](https://github.com/crsx/crsx/tree/master/doc/sphinx). 
+The CRSX documentation source code has its own project [crsxdoc](https://github.com/crsx/crsxdoc). In order to make changes to it, you first need to make a crsxdoc clone on your local machine:
+
+    git clone https://github.com/crsx/crsxdoc.git
 
 For publishing on github pages, the best is to checkout the gh-pages branch as a build subdirectory, like this:
 
-    doc/sphinx$ mkdir build
-    doc/sphinx$ cd build
-    doc/sphinx/build$ git clone https://github.com/crsx/crsx.git html
-    doc/sphinx/build$ cd html
-    doc/sphinx/build/html$ git checkout gh-pages
+    crsxdoc$ mkdir build
+    crsxdoc$ cd build
+    crsxdoc/build$ git clone https://github.com/crsx/crsx.git html
+    crsxdoc/build$ cd html
+    crsxdoc/build//html$ git checkout gh-pages
 
 Then to generate the html files, use this command:
 
-    doc/sphinx$ make html
+    crsxdoc$ make html
 
 which should produce some html files in doc/sphinx/build/html.
 
 To publish, just push changes to the gh-pages branch:
 
-    doc/sphinx/build/html$ git push
+    crsxdoc/build/html$ git push
