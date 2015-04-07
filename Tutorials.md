@@ -1,6 +1,6 @@
-# CRSX Tutorials and Sample Programs
+# Tutorials and Sample Programs
 
-## Tutorials and Sample Programs
+## CRSX Tutorials and Sample Programs
 
 * [Getting Started](Getting Started)
     * Learn how to download, compile, and run CRSX
@@ -17,6 +17,6 @@
 * [CRSX Sample Program #6: Let2](Sample Let2)
     * Learn about Variables and Bindings - Lambda and Meta-substitution
 
-# HACS Tutorials and Sample Programs
+## HACS Tutorials and Sample Programs
 
 * [HACS Manual](http://crsx.org/hacs.pdf) always has the latest HACS manual with examples.
