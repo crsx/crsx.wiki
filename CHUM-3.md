@@ -1,6 +1,6 @@
-CHUM 3 is tentatively scheduled for May 20th, in Cambridge, MA.
+CHUM 3 is scheduled for May 20th, in Cambridge, MA.
 
-Preliminary Agenda:
+
 
 10:00am-12pm: Talks
 --
