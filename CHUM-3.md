@@ -1,4 +1,4 @@
-CHUM 3 is scheduled for May 20th, in Cambridge, MA.
+CHUM 3 is scheduled for May 27th, in Cambridge, MA.
 
 
 
