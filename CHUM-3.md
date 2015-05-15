@@ -1,18 +1,24 @@
-CHUM 3 is scheduled for May 27th, in Cambridge, MA.
+CHUM 3 is scheduled for May 27th, at [IBM Thomas J Watson Research Center](http://www.research.ibm.com/labs/watson/visitor_cambridge.shtml)
+1 Rogers Street, Cambridge, MA 02142.  
 
+# Agenda
 
+## 10:00am-12pm: Talks
 
-10:00am-12pm: Talks
---
+* 10:00am. "Term Graphs: First Order Rewriting With Sharing", Maria Schett 
+* 10:30am. "HACS 1.1 - compiler generation using (almost) the notations of the Dragon Book, with demo!", Kristoffer Rose
+* 11:30am. "CRSXVIZ - Visualization for CRSX term rewriting, with demo", Morris Matsa
 
-* 10:00am. HACS 1.1 - compiler generation using (almost) the notations of the Dragon Book, with demo! (Kris)
-* 11:00am. CRSX 3.3 - report on core engine performance improvement (Lionel)
-* 11:30am. CRSXVIZ - Visualization for CRSX term rewriting, with demo (Morris)
+##12:00am-1:00pm Lunch
 
-12:00am-1:00pm Lunch
---
-
-1pm-4pm: Open discussions
---
-* 1:00pm. CRSX 4.0 - Proposals and discussion.  How does this relate to HACS? Dispatchifier definition and rewrite. (Lionel)
+## 1pm-4pm: Open discussions
+* 1:00pm. "The road from 3 to 4 - Technical report, proposals and discussion.", Lionel Villard
 * 2:00pm. General discussion
+
+# Expected attendees:
+* Kristoffer Rose (Two Sigma)
+* Lionel Villard (IBM)
+* Scott Boag (IBM)
+* Morris Matsa (IBM)
+* Maria Schett (University of Innsbruck)
+* Jose Cambronero (NYU)
