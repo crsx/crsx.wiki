@@ -20,5 +20,6 @@ CHUM 3 is scheduled for May 27th, at [IBM Thomas J Watson Research Center](http:
 * Lionel Villard (IBM)
 * Scott Boag (IBM)
 * Morris Matsa (IBM)
+* Martin Hirzel (IBM)
 * Maria Schett (University of Innsbruck)
 * Jose Cambronero (NYU)
