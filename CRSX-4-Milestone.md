@@ -2,7 +2,7 @@ This wiki page tracks the list of enhancements likely to be in CRSX 4.
 
 ## Performance 
 
-- [Strict Evaluation](https://github.com/crsx/crsx/wiki/Strict-Rewriting)
+- Strict Evaluation
 - Closure conversion (compile time)
 - Functional binder elimination (at runtime)
 
