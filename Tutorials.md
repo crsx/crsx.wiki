@@ -16,7 +16,3 @@
     * Learn about Environments/Properties/Hashes, and Cookies
 * [CRSX Sample Program #6: Let2](Sample Let2)
     * Learn about Variables and Bindings - Lambda and Meta-substitution
-
-## HACS Tutorials and Sample Programs
-
-* [HACS Manual](http://crsx.org/hacs.pdf) always has the latest HACS manual with examples.
