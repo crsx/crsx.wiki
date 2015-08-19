@@ -1,4 +1,4 @@
-CHUM 3 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yorktown Heights, NY](http://www.research.ibm.com/labs/watson/visitor.shtml).
+CHUM 4 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yorktown Heights, NY](http://www.research.ibm.com/labs/watson/visitor.shtml).
 # Agenda
 
 ## 10:00am-12pm: Talks
