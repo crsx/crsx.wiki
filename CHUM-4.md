@@ -21,3 +21,4 @@ CHUM 4 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yo
 * Morris Matsa (IBM)
 * Maria Schett (University of Innsbruck)
 * Julian Nagele (University of Innsbruck)
+* Jose Cambronero (NYU)
