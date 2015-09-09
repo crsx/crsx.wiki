@@ -8,7 +8,7 @@ CHUM 4 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yo
 
 ## 11:00am-12pm: Talks - Part 2 (Room 20-001)
 
-* 11:00am. Automated Termination and Confluence Analysis of Rewrite Systems. (Julian Nagele)
+* 11:00am. [Automated Termination and Confluence Analysis of Rewrite Systems](https://files.slack.com/files-pri/T045CNLC5-F0ACRSLSZ/jnagele_chum4.pdf). ([Julian Nagele](http://cl-informatik.uibk.ac.at/jnagele/))
 
 ##12:00am-1:00pm Lunch
 
