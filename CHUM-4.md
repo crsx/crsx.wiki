@@ -3,7 +3,7 @@ CHUM 4 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yo
 
 ## 10:00am-11am: Talks - Part 1 (Room 20-001)
 
-* 10:00am. [HACS 1.1 - Changes Everything!](http://crsx.org/present11.pdf) (Kristoffer Rose)
+* 10:00am. [HACS 1.1 - Changes Everything!](https://slack-files.com/T045CNLC5-F0AC64G13-3a2a0fd29b) (Kristoffer Rose)
 * 10:30am. [Plank - a minimal base calculus for HACS and maybe Crsx4?](http://crsx.org/plank-present.pdf) (Kristoffer Rose)
 
 ## 11:00am-12pm: Talks - Part 2 (Room 20-001)
