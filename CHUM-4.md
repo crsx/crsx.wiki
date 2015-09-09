@@ -14,7 +14,7 @@ CHUM 4 is scheduled for September 8th 2015, at [IBM Watson Research Center in Yo
 
 ## 1:00pm-2pm: Talks - Part 3 (Room 40-100)
 
-* 1pm-2pm. Optimizing CRSX in CRSX. (Maria Schett)  
+* 1pm-2pm. [Optimizing CRSX in CRSX](https://slack-files.com/T045CNLC5-F0AC68L3W-8e5e403891) [(with overlays)](https://slack-files.com/T045CNLC5-F0AC6HR4Z-7522724ec5). (Maria Schett)  
 
 ## 2pm-4pm. Open discussions (Room 40-100)
 
