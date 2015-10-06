@@ -9,6 +9,7 @@ This page tracks the list of possible optimization.
 * eta-reduction 
 * unboxing
 * fusion
+* partial evaluation
 
 # Runtime 
 
