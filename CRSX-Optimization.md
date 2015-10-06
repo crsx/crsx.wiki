@@ -19,4 +19,5 @@ This page tracks the list of possible optimization.
 * ~~Share constant terms~~ (done)
 * Term dictionary (for increased sharing) 
 * CSE
-* Memoization
+* Memorization
+* Decouple properties from terms
