@@ -8,7 +8,7 @@ This page tracks the list of possible optimization.
 * Strict evaluation (partially done)
 * eta-reduction 
 * unboxing
-
+* fusion
 
 # Runtime 
 
