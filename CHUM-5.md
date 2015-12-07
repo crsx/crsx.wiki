@@ -6,5 +6,5 @@ Please send a message to Kris if you are planning to attend!
 
 The focus of this meeting is:
 
-'''Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS'''
+**Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS**
 
