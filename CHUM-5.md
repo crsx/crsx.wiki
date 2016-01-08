@@ -13,3 +13,5 @@ We will work on the "plank" paper (in the crsx/core repo).
 In addition, Kris has a presentation, if there is interest:
 
 **New Notations for Attribute Grammars and Inference Rules in HACS 2**
+
+This is based on the paper [New Stuff in HACS 2](http://crsx.org/hacs2.pdf).
