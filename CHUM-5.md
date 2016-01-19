@@ -4,14 +4,12 @@ Two Sigma is at 100 Avenue of the Americas, easily reached by New York City Subw
 
 Please send a message to Kris if you are planning to attend!
 
-The focus of this meeting is:
+### Schedule
 
-**Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS**
+* 10-11am: Kristoffer Rose: **New Notations for Attribute Grammars and Inference Rules in HACS 2** based on the paper [New Stuff in HACS 2](http://crsx.org/hacs2.pdf).
 
-We will work on the "plank" paper (in the crsx/core repo).
+* 11am-12pm: Status of core crsx implementation.
 
-In addition, Kris has a presentation, if there is interest:
+* 12pm-1pm: lunch
 
-**New Notations for Attribute Grammars and Inference Rules in HACS 2**
-
-This is based on the paper [New Stuff in HACS 2](http://crsx.org/hacs2.pdf).
+* 1pm-4pm: **Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS** joint work on the "plank" paper (in the crsx/core repo).
