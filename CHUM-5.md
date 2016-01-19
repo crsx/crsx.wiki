@@ -12,4 +12,4 @@ Please send a message to Kris if you are planning to attend!
 
 * 12pm-1pm: lunch
 
-* 1pm-4pm: **Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS** joint work on the "plank" paper (in the crsx/core repo).
+* 1pm-4pm: **Finalizing Core CRSX as a foundation and platform for CRSX4 and HACS** joint hackathon on the "plank" paper (in the crsx/core repo).
